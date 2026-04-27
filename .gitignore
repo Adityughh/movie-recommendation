@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.env
+*.egg-info/
+
+# Models & data
+models/*.pt
+models/*.pkl
+faiss_index/
+cache/
+data/ml-1m/
+data/creditcard.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
